@@ -205,14 +205,3 @@ site behaviour. `E2E_LIVE=0` skips live sites; `BROWSER=<path>` picks the browse
 - Zip the **contents** of `dist/` and upload it to the Chrome Web Store.
 - Store listing: use the permission justifications above; link a privacy policy matching the security and
   privacy model; keep the list attributions (see `NOTICE.md` and the About page).
-
-## Roadmap
-
-1. **Element picker** writing cosmetic rules into Custom rules (the rule editor and user cosmetic bundle exist).
-2. **Settings import/export** (the schema is versioned and sanitised, so import can reuse `sanitizeSettings`).
-3. **Compact category index** (sorted arrays plus binary search) to cut service-worker start-up cost.
-4. **Bundled scriptlet set** for common anti-adblock and `set-constant` cases, as vetted local code.
-5. **More built-in lists** as static rulesets (regional lists, annoyances), off by default.
-6. **CI**: unit tests on every push; e2e against Chrome for Testing nightly; weekly filter-snapshot refresh PRs.
-7. **Firefox/Safari**: the engine is platform-neutral; a browser adapter for `rules.ts` and `cosmetic-service.ts`
-   would be needed.
